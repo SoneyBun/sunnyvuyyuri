@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sunny Vuyyuri</title>
+  <link rel="icon" type="image/png" href="/images/SBNL.png">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <header>
+      <h1>Sunny Vuyyuri</h1>
+    </header>
+
+    <section class="bio">
+      <p>
+        I'm building <a href="linkedin.com/company/banu-engineering">Banu</a>. We focus on uniting students together to execute projects and research.
+      </p>
+      <p>
+        Also, I work at <a href="https://thekindredproject.pages.dev">The Kindred Project</a>, which works at the intersection of policy, advocacy, and youth empowerment, because every young person deserves access to quality education, regardless of where they were born.
+      </p>
+      <p>
+        I occasionally <a href="https://www.linkedin.com/in/svuyyuri">post</a> on Linkedin.
+      </p>
+
+      <p class="contact">
+        Hit me up <a href="#">@svuyyuri</a> (Linkedin) or <a href="mailto:srikar.vuyyuri@gmail.com">srikar.vuyyuri@gmail.com</a> :)
+      </p>
+    </section>
+
+    <!-- 3D Horizontal Rotating Photo Wheel -->
+    <section class="wheel-wrapper" aria-label="Photo gallery">
+      <div class="wheel-stage" id="wheelStage">
+        <div class="wheel-ring" id="wheelRing"></div>
+      </div>
+      <p class="wheel-hint">ikr im so aesthetic :3</p>
+    </section>
+  </main>
+    <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Close photo">&times;</button>
+    <figure class="lightbox-figure">
+      <img id="lightboxImg" src="" alt="" />
+      <figcaption id="lightboxCaption"></figcaption>
+    </figure>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
