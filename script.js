@@ -1,13 +1,13 @@
 // Pair each image in your /images folder with a caption
 const photos = [
   { file: "aurapose.png", caption: "Me at VAFBLA States 26" },
-  { file: "havensleep.png", caption: "Me asleep at Haven DC" },
-  { file: "firstsushi.png", caption: "First time having sushi" },
-  { file: "cacxnsf.png", caption: "National Stem Festival 2026's Roblox World Builders event" },
+  { file: "havensleep.jpg", caption: "Me asleep at Haven DC" },
+  { file: "firstsushi.jpg", caption: "First time having sushi" },
+  { file: "cacxnsf.jpg", caption: "National Stem Festival 2026's Roblox World Builders event" },
   { file: "govtalk.png", caption: "Pitching a policy to a local politician" },
-  { file: "atxdrink.png", caption: "Capital One Cafe in Austin, Texas" },
-  { file: "firstpoker.png", caption: "First time playing poker" },
-  { file: "threeties.png", caption: "My very tie-ny collection" }
+  { file: "atxdrink.jpg", caption: "Capital One Cafe in Austin, Texas" },
+  { file: "firstpoker.jpg", caption: "First time playing poker" },
+  { file: "threeties.jpg", caption: "My very tie-ny collection" }
 ];
 
 const wheelRing = document.getElementById("wheelRing");
